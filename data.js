@@ -21,7 +21,7 @@ const DATA_PULAU = [
         "deskripsi": "Pulau terbesar keenam di dunia, kaya akan budaya Melayu, Batak, Minangkabau, dan Aceh.",
         "menu": [
             {
-                "total": 50,
+                "total": 42,
                 "data": [
                     {
                         "id": "sm-001",
@@ -277,7 +277,7 @@ const DATA_PULAU = [
                             "spicy fried noodles",
                             "acehnese cuisine"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MIE%202024%20P2.jpg?width=800",
+                        "image": "https://www.astronauts.id/blog/wp-content/uploads/2023/10/Resep-Mie-Aceh-Goreng-Simpel-Untuk-Masak-di-Rumah.jpg",
                     "price_range_ind": "Harga bervariasi",
                     "price_source": null,
                     "rating": 4.6,
@@ -422,7 +422,7 @@ const DATA_PULAU = [
                             "traditional",
                             "padang"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
+                        "image": "https://buckets.sasa.co.id/v1/AUTH_Assets/Assets/p/website/medias/page_medias/resep_soto_padang.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto_Padang",
 
                     "price_range_ind": "Rp25.000 - Rp35.000",
@@ -857,7 +857,7 @@ const DATA_PULAU = [
                             "food",
                             "bengkulu"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kopi%20O.jpg?width=800",
+                        "image": "https://ayojalanjalan.com/wp-content/uploads/2020/05/Culinary-_kopi-Bengkulu.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Kopi_tubruk",
 
                     "price_range_ind": "Rp15.000 - Rp25.000",
@@ -902,7 +902,7 @@ const DATA_PULAU = [
                             "food",
                             "riau"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
+                        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu-yiMGfR9mg-U6UGNT7csZ6mRGR9v5yLmR-JFWXX_0fEtjAwCQS0c-t5smBHUgQeuGbLAXethxkRzPlBW6dqnP-qVPuwFn9RDoJE0sXQsuh7nhhpqFdozDa8PPguk7hQNzJGcLEMRFPQ/s16000-rw/kerupuk+atom.png",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
 
                     "price_range_ind": "Rp3.000 - Rp7.000",
@@ -951,7 +951,7 @@ const DATA_PULAU = [
                             "food",
                             "sumatera barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
+                        "image": "https://akcdn.detik.net.id/community/media/visual/2021/10/03/resep-soto-ayam-santan-khas-medan.jpeg?w=700&q=90",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp25.000 - Rp35.000",
@@ -1241,7 +1241,7 @@ const DATA_PULAU = [
                             "food",
                             "kepulauan bangka belitung"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mie%20kuah%20telor%20cabe.jpg?width=800",
+                        "image": "https://akcdn.detik.net.id/community/media/visual/2018/07/11/6561988e-34fb-400a-b780-2e9b7106eff1.jpeg?w=700&q=90",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Mie",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -1286,7 +1286,7 @@ const DATA_PULAU = [
                             "food",
                             "sumatera barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
+                        "image": "https://filebroker-cdn.lazada.co.id/kf/Sfa7de63786d546e6af61eb3e1203002dI.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
 
                     "price_range_ind": "Rp3.000 - Rp7.000",
@@ -1335,7 +1335,7 @@ const DATA_PULAU = [
                             "food",
                             "sumatera selatan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mie%20kuah%20telor%20cabe.jpg?width=800",
+                        "image": "https://korpri.go.id/file_manager/berita/1759843634.jpeg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Mie",
 
                     "price_range_ind": "Rp40.000 - Rp60.000",
@@ -1493,55 +1493,6 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-031",
-                        "name": "Tumis Sayur Bengkulu",
-                        "origin": "Bengkulu",
-                        "category": "Side Dish",
-                        "description_eng": "Stir-fried local vegetables from Bengkulu.",
-                        "description_ind": "Hidangan Tumis Sayur Bengkulu tradisional khas Bengkulu yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Vegetables",
-                            "Garlic",
-                            "Shallots",
-                            "Chili",
-                            "Oyster Sauce",
-                            "Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Sayuran",
-                            "Bawang Putih",
-                            "Bawang Merah",
-                            "Cabai",
-                            "Saus Tiram",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "tumis sayur",
-                            "bengkulu",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "tumis sayur",
-                            "food",
-                            "bengkulu"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayur%20tumis.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Tumis",
-
-                    "price_range_ind": "Harga bervariasi",
-                    "price_source": null,
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
                         "id": "sm-032",
                         "name": "Kerupuk Jambi",
                         "origin": "Jambi",
@@ -1576,7 +1527,7 @@ const DATA_PULAU = [
                             "food",
                             "jambi"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
+                        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa7vnrVSzoB7FUuGQmhddHqRwpz8s7jgCFKgpR7XDQu1oJCJkdLbLTCAe5&s=10",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
 
                     "price_range_ind": "Rp3.000 - Rp7.000",
@@ -1681,55 +1632,6 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-035",
-                        "name": "Ikan Bakar Aceh",
-                        "origin": "Aceh",
-                        "category": "Main Dish",
-                        "description_eng": "Grilled fish with Aceh signature spices.",
-                        "description_ind": "Hidangan Ikan Bakar Aceh tradisional khas Aceh yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Fish",
-                            "Sweet Soy Sauce",
-                            "Garlic",
-                            "Coriander",
-                            "Lime",
-                            "Sambal"
-                        ],
-                        "ingredients_ind": [
-                            "Ikan",
-                            "Kecap Manis",
-                            "Bawang Putih",
-                            "Ketumbar",
-                            "Jeruk Nipis",
-                            "Sambal"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "ikan bakar",
-                            "aceh",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "ikan bakar",
-                            "food",
-                            "aceh"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikan%20kakap%20bakar%20madu.JPG?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Ikan_bakar",
-
-                    "price_range_ind": "Rp10.000 - Rp30.000",
-                    "price_source": "https://www.detik.com/sumut/kuliner/d-7221858/rekomendasi-warung-ikan-bakar-populer-di-medan-banyak-jenis-menu-ikannya",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
                         "id": "sm-036",
                         "name": "Es Campur Sumatera Utara",
                         "origin": "Sumatera Utara",
@@ -1773,51 +1675,6 @@ const DATA_PULAU = [
 
                     "price_range_ind": "Rp5.000 - Rp15.000",
                     "price_source": "https://www.liputan6.com/lifestyle/read/7891206/7-rekomendasi-kuliner-es-campur-di-jogja-enak-dan-legendaris",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-037",
-                        "name": "Kerupuk Kepulauan Riau",
-                        "origin": "Kepulauan Riau",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Kepulauan Riau.",
-                        "description_ind": "Hidangan Kerupuk Kepulauan Riau tradisional khas Kepulauan Riau yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kerupuk",
-                            "kepulauan riau",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "kepulauan riau"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
-
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
                     "rating": null,
                     "rating_platform": null,
                     "rating_source": null,
@@ -1922,55 +1779,6 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-040",
-                        "name": "Tumis Sayur Lampung",
-                        "origin": "Lampung",
-                        "category": "Side Dish",
-                        "description_eng": "Stir-fried local vegetables from Lampung.",
-                        "description_ind": "Hidangan Tumis Sayur Lampung tradisional khas Lampung yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Vegetables",
-                            "Garlic",
-                            "Shallots",
-                            "Chili",
-                            "Oyster Sauce",
-                            "Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Sayuran",
-                            "Bawang Putih",
-                            "Bawang Merah",
-                            "Cabai",
-                            "Saus Tiram",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "tumis sayur",
-                            "lampung",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "tumis sayur",
-                            "food",
-                            "lampung"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayur%20tumis.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Tumis",
-
-                    "price_range_ind": "Harga bervariasi",
-                    "price_source": null,
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
                         "id": "sm-041",
                         "name": "Nasi Goreng Jambi",
                         "origin": "Jambi",
@@ -2014,55 +1822,6 @@ const DATA_PULAU = [
 
                     "price_range_ind": "Rp12.000 - Rp32.000",
                     "price_source": "https://jatim.idntimes.com/food/dining-guide/tempat-makan-nasi-goreng-kaki-lima-enak-di-sidoarjo-c1c2-00-5ynwf-k1z699",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-042",
-                        "name": "Tumis Sayur Bengkulu",
-                        "origin": "Bengkulu",
-                        "category": "Side Dish",
-                        "description_eng": "Stir-fried local vegetables from Bengkulu.",
-                        "description_ind": "Hidangan Tumis Sayur Bengkulu tradisional khas Bengkulu yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Vegetables",
-                            "Garlic",
-                            "Shallots",
-                            "Chili",
-                            "Oyster Sauce",
-                            "Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Sayuran",
-                            "Bawang Putih",
-                            "Bawang Merah",
-                            "Cabai",
-                            "Saus Tiram",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "tumis sayur",
-                            "bengkulu",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "tumis sayur",
-                            "food",
-                            "bengkulu"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayur%20tumis.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Tumis",
-
-                    "price_range_ind": "Harga bervariasi",
-                    "price_source": null,
                     "rating": null,
                     "rating_platform": null,
                     "rating_source": null,
@@ -2167,49 +1926,6 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-045",
-                        "name": "Kopi Khas Jambi",
-                        "origin": "Jambi",
-                        "category": "Beverage",
-                        "description_eng": "Traditional brewed coffee from Jambi.",
-                        "description_ind": "Hidangan Kopi Khas Jambi tradisional khas Jambi yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Ground Coffee",
-                            "Hot Water",
-                            "Sugar"
-                        ],
-                        "ingredients_ind": [
-                            "Bubuk Kopi",
-                            "Air Panas",
-                            "Gula"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kopi khas",
-                            "jambi",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kopi khas",
-                            "food",
-                            "jambi"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kopi%20O.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kopi_tubruk",
-
-                    "price_range_ind": "Rp15.000 - Rp25.000",
-                    "price_source": "https://www.idntimes.com/business/economy/kenapa-kopi-rp18-ribu-dan-rp50-ribu-sama-sama-laku-c1c2-01-3lbgd-kll3qt",
-                    "rating": 4.8,
-                    "rating_platform": "Restaurant Guru (Google reviews)",
-                    "rating_source": "https://restaurantguru.com/Waroeng-kopi-Jambi",
-                    "rating_note": null
-                    },
-                    {
                         "id": "sm-046",
                         "name": "Es Campur Aceh",
                         "origin": "Aceh",
@@ -2308,51 +2024,6 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-048",
-                        "name": "Kerupuk Aceh",
-                        "origin": "Aceh",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Aceh.",
-                        "description_ind": "Hidangan Kerupuk Aceh tradisional khas Aceh yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kerupuk",
-                            "aceh",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "aceh"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
-
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
                         "id": "sm-049",
                         "name": "Kerupuk Sumatera Barat",
                         "origin": "Sumatera Barat",
@@ -2387,52 +2058,7 @@ const DATA_PULAU = [
                             "food",
                             "sumatera barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
-
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-050",
-                        "name": "Kerupuk Aceh",
-                        "origin": "Aceh",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Aceh.",
-                        "description_ind": "Hidangan Kerupuk Aceh tradisional khas Aceh yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kerupuk",
-                            "aceh",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "aceh"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
+                        "image": "https://filebroker-cdn.lazada.co.id/kf/Sfa7de63786d546e6af61eb3e1203002dI.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
 
                     "price_range_ind": "Rp3.000 - Rp7.000",
