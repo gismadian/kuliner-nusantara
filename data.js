@@ -21,7 +21,7 @@ const DATA_PULAU = [
         "deskripsi": "Pulau terbesar keenam di dunia, kaya akan budaya Melayu, Batak, Minangkabau, dan Aceh.",
         "menu": [
             {
-                "total": 42,
+                "total": 30,
                 "data": [
                     {
                         "id": "sm-001",
@@ -69,7 +69,7 @@ const DATA_PULAU = [
                             "west sumatera",
                             "slow cooked beef"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rendang%20daging%20sapi%20asli%20Padang.JPG?width=800",
+                        "image": "https://www.dapurkobe.co.id/wp-content/uploads/rendang-daging-sapi-pedas.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Rendang",
 
                     "price_range_ind": "Rp20.000 - Rp30.000",
@@ -123,7 +123,7 @@ const DATA_PULAU = [
                             "thick gravy satay",
                             "west sumatera"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sate%20Padang%20Mak%20Syukur.jpg?width=800",
+                        "image": "https://asset.kompas.com/crops/hCbVquVhkYe2q3RO7e6CSH2XUH0=/0x0:1000x667/1200x800/data/photo/2021/03/28/60607a72127cd.jpg",
                     "price_range_ind": "Rp17.000 - Rp40.000",
                     "price_source": "https://www.liputan6.com/lifestyle/read/3967713/kuliner-malam-jumat-daging-empuk-dan-bumbu-khas-jadi-andalan-sate-padang-takana-juo",
                     "rating": 4.4,
@@ -175,7 +175,7 @@ const DATA_PULAU = [
                             "south sumatera",
                             "cuko sauce"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pempek%20Palembang.jpg?width=800",
+                        "image": "https://wiratech.co.id/cara-membuat-pempek/",
                     "price_range_ind": "Rp10.000 - Rp25.000",
                     "price_source": "https://www.detik.com/sumbagsel/kuliner/d-7122988/heboh-pempek-5-biji-rp-119-ribu-berapa-harga-standar-di-palembang",
                     "rating": 4,
@@ -225,7 +225,7 @@ const DATA_PULAU = [
                             "north sumatera",
                             "pandan cake"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bika%20ambon%20pandan.jpg?width=800",
+                        "image": "https://blog.tokowahab.com/resep-bika-ambon-istimewa-dengan-cara-memasaknya/",
                     "price_range_ind": "Harga bervariasi",
                     "price_source": null,
                     "rating": 3.9,
@@ -324,7 +324,7 @@ const DATA_PULAU = [
                             "traditional",
                             "padang"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dendeng%20balado.JPG?width=800",
+                        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk9lCDoHeU2WKW5kEB9DdxtNdde6iXtlpEuNahJZHaQ0Zai13D_crjkk7T8N4ZO1t8VmC7IPQpMedzgPYEkvMRiIk2SCGl7ghPqFgrVsE&s=10",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Dendeng_balado",
 
                     "price_range_ind": "Rp20.000 - Rp30.000",
@@ -373,7 +373,7 @@ const DATA_PULAU = [
                             "traditional",
                             "bukittinggi"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayam%20Pop%201.jpg?width=800",
+                        "image": "https://img-global.cpcdn.com/steps/0d4d0cb19e7b74b6/400x400cq80/photo.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Ayam_pop",
 
                     "price_range_ind": "Rp10.000 - Rp35.000",
@@ -471,7 +471,7 @@ const DATA_PULAU = [
                             "traditional",
                             "palembang"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mie%20Celor%20Palembang.jpg?width=800",
+                        "image": "https://www.indonesia.travel/contentassets/5542d368253b4af586c73c87015c3500/mie-celor.jpeg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Mie_celor",
 
                     "price_range_ind": "Rp40.000 - Rp60.000",
@@ -520,7 +520,7 @@ const DATA_PULAU = [
                             "traditional",
                             "bangka"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lempah%20kuning%20stew.JPG?width=800",
+                        "image": "https://www.pastisania.com/storage/app/media/Resep%20Lempah%20Kuning%20Bangka.webp",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Lempah_kuning",
 
                     "price_range_ind": "Rp35.000 - Rp65.000",
@@ -569,7 +569,7 @@ const DATA_PULAU = [
                             "traditional",
                             "aceh"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Masakan%20Khas%20Kota%20Aceh%20Ayam%20Tangkap.jpg?width=800",
+                        "image": "https://image.idn.media/post/20260607/pexels-kemas-prima-2155631447-33869807_d4aaadbc-9265-4b2a-8b70-f3e2cf760a2e.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Ayam_tangkap",
 
                     "price_range_ind": "Harga bervariasi",
@@ -618,7 +618,7 @@ const DATA_PULAU = [
                             "traditional",
                             "padang"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gulai%20tunjang.JPG?width=800",
+                        "image": "https://blog.tokowahab.com/resep-gulai-tunjang-enak-asli-minang/",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Gulai",
 
                     "price_range_ind": "Harga bervariasi",
@@ -667,7 +667,7 @@ const DATA_PULAU = [
                             "traditional",
                             "pariaman"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sate%20Ayam%20Panggang.jpg?width=800",
+                        "image": "https://asset.kompas.com/crops/hCbVquVhkYe2q3RO7e6CSH2XUH0=/0x0:1000x667/1200x800/data/photo/2021/03/28/60607a72127cd.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Sate_Padang",
 
                     "price_range_ind": "Rp17.000 - Rp40.000",
@@ -716,7 +716,7 @@ const DATA_PULAU = [
                             "traditional",
                             "karo"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Se'i%20Babi%203.JPG?width=800",
+                        "image": "https://www.foodandwine.com/thmb/-U12Omx0c6YfuDhqziIHEQwbi5s=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/babi-panggang-karo-north-sumatran-grilled-pork-and-sambal-andaliman-FT-RECIPE0521-d5a377b3bafc45e9a7012450d88bde1c.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Babi_panggang_karo",
 
                     "price_range_ind": "Rp25.000 - Rp50.000",
@@ -765,7 +765,7 @@ const DATA_PULAU = [
                             "traditional",
                             "palembang"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tekwan%20Palembang.jpg?width=800",
+                        "image": "https://assets-cloudflare.segari-ops.id/recipes/tekwan-lsbc0wi4novQB.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Tekwan",
 
                     "price_range_ind": "Harga bervariasi",
@@ -814,7 +814,7 @@ const DATA_PULAU = [
                             "food",
                             "lampung"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://assets.telkomsel.com/public/2025-03/es-campur.png?VersionId=WJOCfwqvkF_mpBZCLRkV6QO3ghH0dRV6",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp5.000 - Rp15.000",
@@ -826,94 +826,6 @@ const DATA_PULAU = [
                     },
                     {
                         "id": "sm-017",
-                        "name": "Kopi Khas Bengkulu",
-                        "origin": "Bengkulu",
-                        "category": "Beverage",
-                        "description_eng": "Traditional brewed coffee from Bengkulu.",
-                        "description_ind": "Hidangan Kopi Khas Bengkulu tradisional khas Bengkulu yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Ground Coffee",
-                            "Hot Water",
-                            "Sugar"
-                        ],
-                        "ingredients_ind": [
-                            "Bubuk Kopi",
-                            "Air Panas",
-                            "Gula"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kopi khas",
-                            "bengkulu",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kopi khas",
-                            "food",
-                            "bengkulu"
-                        ],
-                        "image": "https://ayojalanjalan.com/wp-content/uploads/2020/05/Culinary-_kopi-Bengkulu.jpg",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kopi_tubruk",
-
-                    "price_range_ind": "Rp15.000 - Rp25.000",
-                    "price_source": "https://www.idntimes.com/business/economy/kenapa-kopi-rp18-ribu-dan-rp50-ribu-sama-sama-laku-c1c2-01-3lbgd-kll3qt",
-                    "rating": 4.7,
-                    "rating_platform": "TripAdvisor",
-                    "rating_source": "https://www.tripadvisor.co.id/Restaurant_Review-g1472388-d8492326-Reviews-Bencoolen_Coffee_House-Bengkulu_Bengkulu_Province_Sumatra.html",
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-018",
-                        "name": "Kerupuk Riau",
-                        "origin": "Riau",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Riau.",
-                        "description_ind": "Hidangan Kerupuk Riau tradisional khas Riau yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kerupuk",
-                            "riau",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "riau"
-                        ],
-                        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu-yiMGfR9mg-U6UGNT7csZ6mRGR9v5yLmR-JFWXX_0fEtjAwCQS0c-t5smBHUgQeuGbLAXethxkRzPlBW6dqnP-qVPuwFn9RDoJE0sXQsuh7nhhpqFdozDa8PPguk7hQNzJGcLEMRFPQ/s16000-rw/kerupuk+atom.png",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
-
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-019",
                         "name": "Soto Sumatera Barat",
                         "origin": "Sumatera Barat",
                         "category": "Main Dish",
@@ -962,7 +874,7 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-020",
+                        "id": "sm-018",
                         "name": "Kue Basah Aceh",
                         "origin": "Aceh",
                         "category": "Snack",
@@ -1000,7 +912,7 @@ const DATA_PULAU = [
                             "food",
                             "aceh"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kue%20basah%20kue%20pisang%20kue%20ku.JPG?width=800",
+                        "image": "https://www.unileverfoodsolutions.co.id/id/inspirasi-chef/kuliner-autentik-indonesia/10-makanan-terkenal-khas-aceh-untuk-ide-menu-resto/jcr:content/parsys/set1/row3/span8/textimage_69226933_c_1900750342/image.transform/jpeg-optimized/image.1739227765155.jpg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Kue",
 
                     "price_range_ind": "Rp7.500 - Rp15.000",
@@ -1011,199 +923,7 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-021",
-                        "name": "Sambal Sumatera Utara",
-                        "origin": "Sumatera Utara",
-                        "category": "Condiment",
-                        "description_eng": "Spicy signature chili paste from Sumatera Utara.",
-                        "description_ind": "Hidangan Sambal Sumatera Utara tradisional khas Sumatera Utara yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Red Chili",
-                            "Shallots",
-                            "Garlic",
-                            "Tomato",
-                            "Tamarind",
-                            "Salt"
-                        ],
-                        "ingredients_ind": [
-                            "Cabai Merah",
-                            "Bawang Merah",
-                            "Bawang Putih",
-                            "Tomat",
-                            "Asam",
-                            "Garam"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "sambal",
-                            "sumatera utara",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "sambal",
-                            "food",
-                            "sumatera utara"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SAMBAL%20BAWANG.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Sambal",
-
-                    "price_range_ind": "Harga bervariasi",
-                    "price_source": null,
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-022",
-                        "name": "Ikan Bakar Kepulauan Bangka Belitung",
-                        "origin": "Kepulauan Bangka Belitung",
-                        "category": "Main Dish",
-                        "description_eng": "Grilled fish with Kepulauan Bangka Belitung signature spices.",
-                        "description_ind": "Hidangan Ikan Bakar Kepulauan Bangka Belitung tradisional khas Kepulauan Bangka Belitung yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Fish",
-                            "Sweet Soy Sauce",
-                            "Garlic",
-                            "Coriander",
-                            "Lime",
-                            "Sambal"
-                        ],
-                        "ingredients_ind": [
-                            "Ikan",
-                            "Kecap Manis",
-                            "Bawang Putih",
-                            "Ketumbar",
-                            "Jeruk Nipis",
-                            "Sambal"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "ikan bakar",
-                            "kepulauan bangka belitung",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "ikan bakar",
-                            "food",
-                            "kepulauan bangka belitung"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikan%20kakap%20bakar%20madu.JPG?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Ikan_bakar",
-
-                    "price_range_ind": "Rp10.000 - Rp30.000",
-                    "price_source": "https://www.detik.com/sumut/kuliner/d-7221858/rekomendasi-warung-ikan-bakar-populer-di-medan-banyak-jenis-menu-ikannya",
-                    "rating": 4.3,
-                    "rating_platform": "TripAdvisor",
-                    "rating_source": "https://www.tripadvisor.in/Restaurant_Review-g3737841-d10524908-Reviews-Raja_Seafood_Belitung-Tanjung_Pandan_Belitung_Island_Bangka_Belitung_Islands_Su.html",
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-023",
-                        "name": "Sate Jambi",
-                        "origin": "Jambi",
-                        "category": "Main Dish",
-                        "description_eng": "Grilled skewers with local Jambi marinade.",
-                        "description_ind": "Hidangan Sate Jambi tradisional khas Jambi yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Chicken",
-                            "Sweet Soy Sauce",
-                            "Shallots",
-                            "Coriander",
-                            "Peanut Sauce",
-                            "Rice Cakes"
-                        ],
-                        "ingredients_ind": [
-                            "Ayam",
-                            "Kecap Manis",
-                            "Bawang Merah",
-                            "Ketumbar",
-                            "Bumbu Kacang",
-                            "Lontong"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "sate",
-                            "jambi",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "sate",
-                            "food",
-                            "jambi"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sate%20Ayam%20Panggang.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Sate",
-
-                    "price_range_ind": "Rp15.000 - Rp25.000",
-                    "price_source": "https://video.tribunnews.com/travel/972435/cicipi-sate-kambing-pak-pur-tawangmangu-harga-rp21-ribu-dapat-10-tusuk-dengan-bumbu-yang-meresap",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-024",
-                        "name": "Kerupuk Kepulauan Riau",
-                        "origin": "Kepulauan Riau",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Kepulauan Riau.",
-                        "description_ind": "Hidangan Kerupuk Kepulauan Riau tradisional khas Kepulauan Riau yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kerupuk",
-                            "kepulauan riau",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "kepulauan riau"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
-
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-025",
+                        "id": "sm-019",
                         "name": "Mie Kuah Kepulauan Bangka Belitung",
                         "origin": "Kepulauan Bangka Belitung",
                         "category": "Main Dish",
@@ -1241,7 +961,7 @@ const DATA_PULAU = [
                             "food",
                             "kepulauan bangka belitung"
                         ],
-                        "image": "https://akcdn.detik.net.id/community/media/visual/2018/07/11/6561988e-34fb-400a-b780-2e9b7106eff1.jpeg?w=700&q=90",
+                        "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/mamuju/file_6b08f3928e6f17.10967136.webp",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Mie",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -1252,52 +972,7 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-026",
-                        "name": "Kerupuk Sumatera Barat",
-                        "origin": "Sumatera Barat",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Sumatera Barat.",
-                        "description_ind": "Hidangan Kerupuk Sumatera Barat tradisional khas Sumatera Barat yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kerupuk",
-                            "sumatera barat",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "sumatera barat"
-                        ],
-                        "image": "https://filebroker-cdn.lazada.co.id/kf/Sfa7de63786d546e6af61eb3e1203002dI.jpg",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
-
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-027",
+                        "id": "sm-020",
                         "name": "Mie Kuah Sumatera Selatan",
                         "origin": "Sumatera Selatan",
                         "category": "Main Dish",
@@ -1346,440 +1021,7 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-028",
-                        "name": "Tumis Sayur Bengkulu",
-                        "origin": "Bengkulu",
-                        "category": "Side Dish",
-                        "description_eng": "Stir-fried local vegetables from Bengkulu.",
-                        "description_ind": "Hidangan Tumis Sayur Bengkulu tradisional khas Bengkulu yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Vegetables",
-                            "Garlic",
-                            "Shallots",
-                            "Chili",
-                            "Oyster Sauce",
-                            "Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Sayuran",
-                            "Bawang Putih",
-                            "Bawang Merah",
-                            "Cabai",
-                            "Saus Tiram",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "tumis sayur",
-                            "bengkulu",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "tumis sayur",
-                            "food",
-                            "bengkulu"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayur%20tumis.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Tumis",
-
-                    "price_range_ind": "Harga bervariasi",
-                    "price_source": null,
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-029",
-                        "name": "Ikan Bakar Aceh",
-                        "origin": "Aceh",
-                        "category": "Main Dish",
-                        "description_eng": "Grilled fish with Aceh signature spices.",
-                        "description_ind": "Hidangan Ikan Bakar Aceh tradisional khas Aceh yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Fish",
-                            "Sweet Soy Sauce",
-                            "Garlic",
-                            "Coriander",
-                            "Lime",
-                            "Sambal"
-                        ],
-                        "ingredients_ind": [
-                            "Ikan",
-                            "Kecap Manis",
-                            "Bawang Putih",
-                            "Ketumbar",
-                            "Jeruk Nipis",
-                            "Sambal"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "ikan bakar",
-                            "aceh",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "ikan bakar",
-                            "food",
-                            "aceh"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikan%20kakap%20bakar%20madu.JPG?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Ikan_bakar",
-
-                    "price_range_ind": "Rp10.000 - Rp30.000",
-                    "price_source": "https://www.detik.com/sumut/kuliner/d-7221858/rekomendasi-warung-ikan-bakar-populer-di-medan-banyak-jenis-menu-ikannya",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-030",
-                        "name": "Sambal Kepulauan Bangka Belitung",
-                        "origin": "Kepulauan Bangka Belitung",
-                        "category": "Condiment",
-                        "description_eng": "Spicy signature chili paste from Kepulauan Bangka Belitung.",
-                        "description_ind": "Hidangan Sambal Kepulauan Bangka Belitung tradisional khas Kepulauan Bangka Belitung yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Red Chili",
-                            "Shallots",
-                            "Garlic",
-                            "Tomato",
-                            "Tamarind",
-                            "Salt"
-                        ],
-                        "ingredients_ind": [
-                            "Cabai Merah",
-                            "Bawang Merah",
-                            "Bawang Putih",
-                            "Tomat",
-                            "Asam",
-                            "Garam"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "sambal",
-                            "kepulauan bangka belitung",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "sambal",
-                            "food",
-                            "kepulauan bangka belitung"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SAMBAL%20BAWANG.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Sambal",
-
-                    "price_range_ind": "Harga bervariasi",
-                    "price_source": null,
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-032",
-                        "name": "Kerupuk Jambi",
-                        "origin": "Jambi",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Jambi.",
-                        "description_ind": "Hidangan Kerupuk Jambi tradisional khas Jambi yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kerupuk",
-                            "jambi",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "jambi"
-                        ],
-                        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa7vnrVSzoB7FUuGQmhddHqRwpz8s7jgCFKgpR7XDQu1oJCJkdLbLTCAe5&s=10",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
-
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-033",
-                        "name": "Kerupuk Aceh",
-                        "origin": "Aceh",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Aceh.",
-                        "description_ind": "Hidangan Kerupuk Aceh tradisional khas Aceh yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
-                        ],
-                        "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "kerupuk",
-                            "aceh",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "aceh"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Menjemur%20Kerupuk%20Ikan.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
-
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-034",
-                        "name": "Sate Kepulauan Bangka Belitung",
-                        "origin": "Kepulauan Bangka Belitung",
-                        "category": "Main Dish",
-                        "description_eng": "Grilled skewers with local Kepulauan Bangka Belitung marinade.",
-                        "description_ind": "Hidangan Sate Kepulauan Bangka Belitung tradisional khas Kepulauan Bangka Belitung yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Chicken",
-                            "Sweet Soy Sauce",
-                            "Shallots",
-                            "Coriander",
-                            "Peanut Sauce",
-                            "Rice Cakes"
-                        ],
-                        "ingredients_ind": [
-                            "Ayam",
-                            "Kecap Manis",
-                            "Bawang Merah",
-                            "Ketumbar",
-                            "Bumbu Kacang",
-                            "Lontong"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "sate",
-                            "kepulauan bangka belitung",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "sate",
-                            "food",
-                            "kepulauan bangka belitung"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sate%20Ayam%20Panggang.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Sate",
-
-                    "price_range_ind": "Rp15.000 - Rp25.000",
-                    "price_source": "https://video.tribunnews.com/travel/972435/cicipi-sate-kambing-pak-pur-tawangmangu-harga-rp21-ribu-dapat-10-tusuk-dengan-bumbu-yang-meresap",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-036",
-                        "name": "Es Campur Sumatera Utara",
-                        "origin": "Sumatera Utara",
-                        "category": "Dessert",
-                        "description_eng": "Refreshing mixed ice dessert from Sumatera Utara.",
-                        "description_ind": "Hidangan Es Campur Sumatera Utara tradisional khas Sumatera Utara yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Shaved Ice",
-                            "Mixed Fruits",
-                            "Grass Jelly",
-                            "Coconut Milk",
-                            "Palm Sugar Syrup",
-                            "Condensed Milk"
-                        ],
-                        "ingredients_ind": [
-                            "Es Serut",
-                            "Buah Campur",
-                            "Cincau",
-                            "Santan",
-                            "Sirup Gula Merah",
-                            "Susu Kental Manis"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "es campur",
-                            "sumatera utara",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "es campur",
-                            "food",
-                            "sumatera utara"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
-
-                    "price_range_ind": "Rp5.000 - Rp15.000",
-                    "price_source": "https://www.liputan6.com/lifestyle/read/7891206/7-rekomendasi-kuliner-es-campur-di-jogja-enak-dan-legendaris",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-038",
-                        "name": "Sambal Aceh",
-                        "origin": "Aceh",
-                        "category": "Condiment",
-                        "description_eng": "Spicy signature chili paste from Aceh.",
-                        "description_ind": "Hidangan Sambal Aceh tradisional khas Aceh yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Red Chili",
-                            "Shallots",
-                            "Garlic",
-                            "Tomato",
-                            "Tamarind",
-                            "Salt"
-                        ],
-                        "ingredients_ind": [
-                            "Cabai Merah",
-                            "Bawang Merah",
-                            "Bawang Putih",
-                            "Tomat",
-                            "Asam",
-                            "Garam"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": true,
-                        "search_keywords_ind": [
-                            "sambal",
-                            "aceh",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "sambal",
-                            "food",
-                            "aceh"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Sambal",
-
-                    "price_range_ind": "Harga bervariasi",
-                    "price_source": null,
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-039",
-                        "name": "Sate Aceh",
-                        "origin": "Aceh",
-                        "category": "Main Dish",
-                        "description_eng": "Grilled skewers with local Aceh marinade.",
-                        "description_ind": "Hidangan Sate Aceh tradisional khas Aceh yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Chicken",
-                            "Sweet Soy Sauce",
-                            "Shallots",
-                            "Coriander",
-                            "Peanut Sauce",
-                            "Rice Cakes"
-                        ],
-                        "ingredients_ind": [
-                            "Ayam",
-                            "Kecap Manis",
-                            "Bawang Merah",
-                            "Ketumbar",
-                            "Bumbu Kacang",
-                            "Lontong"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "sate",
-                            "aceh",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "sate",
-                            "food",
-                            "aceh"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sate%20Ayam%20Panggang.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Sate",
-
-                    "price_range_ind": "Rp15.000 - Rp25.000",
-                    "price_source": "https://video.tribunnews.com/travel/972435/cicipi-sate-kambing-pak-pur-tawangmangu-harga-rp21-ribu-dapat-10-tusuk-dengan-bumbu-yang-meresap",
-                    "rating": 4.4,
-                    "rating_platform": "TripAdvisor",
-                    "rating_source": "https://www.tripadvisor.com/Restaurant_Review-g317109-d8800771-Reviews-Sate_Matang_D_Wan-Banda_Aceh_Aceh_Sumatra.html",
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-041",
+                        "id": "sm-021",
                         "name": "Nasi Goreng Jambi",
                         "origin": "Jambi",
                         "category": "Main Dish",
@@ -1817,7 +1059,7 @@ const DATA_PULAU = [
                             "food",
                             "jambi"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasi%20goreng%20indonesia.jpg?width=800",
+                        "image": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/ff376bc0-aebe-4526-a8a2-73cf2c4cb073_Go-Biz_20211021_164621.jpeg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Nasi_goreng",
 
                     "price_range_ind": "Rp12.000 - Rp32.000",
@@ -1828,56 +1070,7 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-043",
-                        "name": "Nasi Goreng Sumatera Utara",
-                        "origin": "Sumatera Utara",
-                        "category": "Main Dish",
-                        "description_eng": "Savory fried rice unique to Sumatera Utara.",
-                        "description_ind": "Hidangan Nasi Goreng Sumatera Utara tradisional khas Sumatera Utara yang sangat digemari.",
-                        "ingredients_eng": [
-                            "Rice",
-                            "Shallots",
-                            "Garlic",
-                            "Chili",
-                            "Sweet Soy Sauce",
-                            "Egg"
-                        ],
-                        "ingredients_ind": [
-                            "Nasi Putih",
-                            "Bawang Merah",
-                            "Bawang Putih",
-                            "Cabai",
-                            "Kecap Manis",
-                            "Telur"
-                        ],
-                        "flavor_profile": [
-                            "Savory",
-                            "Authentic"
-                        ],
-                        "is_halal": true,
-                        "is_vegetarian": false,
-                        "search_keywords_ind": [
-                            "nasi goreng",
-                            "sumatera utara",
-                            "indonesia"
-                        ],
-                        "search_keywords_eng": [
-                            "nasi goreng",
-                            "food",
-                            "sumatera utara"
-                        ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasi%20goreng%20indonesia.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Nasi_goreng",
-
-                    "price_range_ind": "Rp12.000 - Rp32.000",
-                    "price_source": "https://jatim.idntimes.com/food/dining-guide/tempat-makan-nasi-goreng-kaki-lima-enak-di-sidoarjo-c1c2-00-5ynwf-k1z699",
-                    "rating": null,
-                    "rating_platform": null,
-                    "rating_source": null,
-                    "rating_note": null
-                    },
-                    {
-                        "id": "sm-044",
+                        "id": "sm-022",
                         "name": "Bubur Ayam Lampung",
                         "origin": "Lampung",
                         "category": "Main Dish",
@@ -1915,7 +1108,7 @@ const DATA_PULAU = [
                             "food",
                             "lampung"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
+                        "image": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/ba1fbaf0-6380-4564-97a8-8768bddbb550_Go-Biz_20220811_085827.jpeg",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp5.000 - Rp10.000",
@@ -1926,143 +1119,364 @@ const DATA_PULAU = [
                     "rating_note": null
                     },
                     {
-                        "id": "sm-046",
-                        "name": "Es Campur Aceh",
-                        "origin": "Aceh",
-                        "category": "Dessert",
-                        "description_eng": "Refreshing mixed ice dessert from Aceh.",
-                        "description_ind": "Hidangan Es Campur Aceh tradisional khas Aceh yang sangat digemari.",
+                        "id": "sm-023",
+                        "name": "Asam Padeh",
+                        "origin": "Padang",
+                        "category": "Main Dish",
+                        "description_eng": "A Minangkabau hot-and-sour stew, usually made with fish, cooked with chili, tomato, and sour fruit.",
+                        "description_ind": "Masakan khas Minangkabau berkuah asam pedas, biasanya berisi ikan yang dimasak dengan cabai, tomat, dan bumbu asam.",
                         "ingredients_eng": [
-                            "Shaved Ice",
-                            "Mixed Fruits",
-                            "Grass Jelly",
-                            "Coconut Milk",
-                            "Palm Sugar Syrup",
-                            "Condensed Milk"
+                            "Fish",
+                            "Red Chili",
+                            "Tomato",
+                            "Shallots",
+                            "Garlic",
+                            "Tamarind"
                         ],
                         "ingredients_ind": [
-                            "Es Serut",
-                            "Buah Campur",
-                            "Cincau",
-                            "Santan",
-                            "Sirup Gula Merah",
-                            "Susu Kental Manis"
+                            "Ikan",
+                            "Cabai Merah",
+                            "Tomat",
+                            "Bawang Merah",
+                            "Bawang Putih",
+                            "Asam"
                         ],
                         "flavor_profile": [
-                            "Savory",
-                            "Authentic"
+                            "Spicy",
+                            "Sour",
+                            "Savory"
                         ],
                         "is_halal": true,
-                        "is_vegetarian": true,
+                        "is_vegetarian": false,
                         "search_keywords_ind": [
-                            "es campur",
-                            "aceh",
-                            "indonesia"
+                            "asam padeh",
+                            "padang",
+                            "kuliner"
                         ],
                         "search_keywords_eng": [
-                            "es campur",
-                            "food",
-                            "aceh"
+                            "asam padeh",
+                            "traditional",
+                            "padang"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
+                        "image": "https://assets-cloudflare.segari-ops.id/recipes%2FAsam-Padeh-Ikan-Tongkol-lsbcmocl571FU.jpeg",
+                    "ingredients_source": null,
 
-                    "price_range_ind": "Rp5.000 - Rp15.000",
-                    "price_source": "https://www.liputan6.com/lifestyle/read/7891206/7-rekomendasi-kuliner-es-campur-di-jogja-enak-dan-legendaris",
+                    "price_range_ind": "Harga bervariasi",
+                    "price_source": null,
                     "rating": null,
                     "rating_platform": null,
                     "rating_source": null,
                     "rating_note": null
                     },
                     {
-                        "id": "sm-047",
-                        "name": "Sate Kepulauan Riau",
-                        "origin": "Kepulauan Riau",
+                        "id": "sm-024",
+                        "name": "Malbi",
+                        "origin": "Palembang",
                         "category": "Main Dish",
-                        "description_eng": "Grilled skewers with local Kepulauan Riau marinade.",
-                        "description_ind": "Hidangan Sate Kepulauan Riau tradisional khas Kepulauan Riau yang sangat digemari.",
+                        "description_eng": "A Palembang beef dish cooked in a sweet, savory, and spiced dark sauce.",
+                        "description_ind": "Hidangan daging sapi khas Palembang yang dimasak dengan bumbu rempah berkuah kecokelatan, manis dan gurih.",
                         "ingredients_eng": [
-                            "Chicken",
+                            "Beef",
                             "Sweet Soy Sauce",
                             "Shallots",
-                            "Coriander",
-                            "Peanut Sauce",
-                            "Rice Cakes"
+                            "Garlic",
+                            "Spices"
                         ],
                         "ingredients_ind": [
-                            "Ayam",
+                            "Daging Sapi",
                             "Kecap Manis",
                             "Bawang Merah",
-                            "Ketumbar",
-                            "Bumbu Kacang",
-                            "Lontong"
+                            "Bawang Putih",
+                            "Rempah"
                         ],
                         "flavor_profile": [
+                            "Sweet",
                             "Savory",
                             "Authentic"
                         ],
                         "is_halal": true,
                         "is_vegetarian": false,
                         "search_keywords_ind": [
-                            "sate",
-                            "kepulauan riau",
-                            "indonesia"
+                            "malbi",
+                            "palembang",
+                            "kuliner"
                         ],
                         "search_keywords_eng": [
-                            "sate",
-                            "food",
-                            "kepulauan riau"
+                            "malbi",
+                            "traditional",
+                            "palembang"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sate%20Ayam%20Panggang.jpg?width=800",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Sate",
+                        "image": "https://www.indonesia.travel/contentassets/10e6b2318aa94836a597dbd341215118/malbi.jpeg",
+                    "ingredients_source": null,
 
-                    "price_range_ind": "Rp15.000 - Rp25.000",
-                    "price_source": "https://video.tribunnews.com/travel/972435/cicipi-sate-kambing-pak-pur-tawangmangu-harga-rp21-ribu-dapat-10-tusuk-dengan-bumbu-yang-meresap",
+                    "price_range_ind": "Harga bervariasi",
+                    "price_source": null,
                     "rating": null,
                     "rating_platform": null,
                     "rating_source": null,
                     "rating_note": null
                     },
                     {
-                        "id": "sm-049",
-                        "name": "Kerupuk Sumatera Barat",
-                        "origin": "Sumatera Barat",
-                        "category": "Snack",
-                        "description_eng": "Crispy traditional crackers from Sumatera Barat.",
-                        "description_ind": "Hidangan Kerupuk Sumatera Barat tradisional khas Sumatera Barat yang sangat digemari.",
+                        "id": "sm-025",
+                        "name": "Tempoyak",
+                        "origin": "Sumatera",
+                        "category": "Condiment",
+                        "description_eng": "A Sumatran condiment made from fermented durian, often eaten as a sambal with rice.",
+                        "description_ind": "Olahan durian yang difermentasi khas Sumatera, sering dimakan sebagai sambal bersama nasi.",
                         "ingredients_eng": [
-                            "Tapioca Flour",
-                            "Garlic",
-                            "Salt",
-                            "White Pepper"
+                            "Fermented Durian",
+                            "Chili",
+                            "Shallots",
+                            "Salt"
                         ],
                         "ingredients_ind": [
-                            "Tepung Tapioka",
-                            "Bawang Putih",
-                            "Garam",
-                            "Merica"
+                            "Durian Fermentasi",
+                            "Cabai",
+                            "Bawang Merah",
+                            "Garam"
                         ],
                         "flavor_profile": [
+                            "Sour",
                             "Savory",
                             "Authentic"
                         ],
                         "is_halal": true,
                         "is_vegetarian": true,
                         "search_keywords_ind": [
-                            "kerupuk",
-                            "sumatera barat",
-                            "indonesia"
+                            "tempoyak",
+                            "durian fermentasi",
+                            "sumatera"
                         ],
                         "search_keywords_eng": [
-                            "kerupuk",
-                            "food",
-                            "sumatera barat"
+                            "tempoyak",
+                            "fermented durian",
+                            "sumatra"
                         ],
-                        "image": "https://filebroker-cdn.lazada.co.id/kf/Sfa7de63786d546e6af61eb3e1203002dI.jpg",
-                    "ingredients_source": "https://id.wikipedia.org/wiki/Kerupuk",
+                        "image": "https://s3-publishing-cmn-svc-prd.s3.ap-southeast-1.amazonaws.com/article/1AqfbAjm_LxZf-vvhAaK_/original/077705300_1597213689-Sambal-Tempoyak-Bikin-Parah-Masalah-Asam-Lambung-Ini-Kata-Dokter-shutterstock_1492977269.jpg",
+                    "ingredients_source": null,
 
-                    "price_range_ind": "Rp3.000 - Rp7.000",
-                    "price_source": "https://jateng.tribunnews.com/umkm/1272082/curhat-pedagang-kerupuk-di-semarang-harga-rp5000-ukuran-makin-mini-dan-isi-berkurang",
+                    "price_range_ind": "Harga bervariasi",
+                    "price_source": null,
+                    "rating": null,
+                    "rating_platform": null,
+                    "rating_source": null,
+                    "rating_note": null
+                    },
+                    {
+                        "id": "sm-026",
+                        "name": "Teh Talua",
+                        "origin": "Padang",
+                        "category": "Beverage",
+                        "description_eng": "A Minangkabau tea drink whisked with egg yolk, sugar, and a squeeze of lime.",
+                        "description_ind": "Minuman khas Minangkabau dari teh yang dikocok dengan kuning telur, gula, dan perasan jeruk nipis.",
+                        "ingredients_eng": [
+                            "Tea",
+                            "Egg Yolk",
+                            "Sugar",
+                            "Lime"
+                        ],
+                        "ingredients_ind": [
+                            "Teh",
+                            "Kuning Telur",
+                            "Gula",
+                            "Jeruk Nipis"
+                        ],
+                        "flavor_profile": [
+                            "Sweet",
+                            "Authentic"
+                        ],
+                        "is_halal": true,
+                        "is_vegetarian": true,
+                        "search_keywords_ind": [
+                            "teh talua",
+                            "teh telur",
+                            "padang"
+                        ],
+                        "search_keywords_eng": [
+                            "teh talua",
+                            "egg tea",
+                            "padang"
+                        ],
+                        "image": "https://images.alodokter.com/dk0z4ums3/image/upload/v1762335470/attached_image/teh-talua-perpaduan-teh-dan-telur-yang-legendaris.jpg",
+                    "ingredients_source": null,
+
+                    "price_range_ind": "Harga bervariasi",
+                    "price_source": null,
+                    "rating": null,
+                    "rating_platform": null,
+                    "rating_source": null,
+                    "rating_note": null
+                    },
+                    {
+                        "id": "sm-027",
+                        "name": "Es Laksamana Mengamuk",
+                        "origin": "Riau",
+                        "category": "Beverage",
+                        "description_eng": "A Riau iced drink with a sweet, creamy and refreshing taste.",
+                        "description_ind": "Minuman es khas Riau yang manis, segar, dan berkuah susu.",
+                        "ingredients_eng": [
+                            "Shaved Ice",
+                            "Syrup",
+                            "Condensed Milk",
+                            "Mixed Toppings"
+                        ],
+                        "ingredients_ind": [
+                            "Es Serut",
+                            "Sirup",
+                            "Susu Kental Manis",
+                            "Isian Campur"
+                        ],
+                        "flavor_profile": [
+                            "Sweet",
+                            "Authentic"
+                        ],
+                        "is_halal": true,
+                        "is_vegetarian": true,
+                        "search_keywords_ind": [
+                            "es laksamana mengamuk",
+                            "riau",
+                            "minuman"
+                        ],
+                        "search_keywords_eng": [
+                            "es laksamana mengamuk",
+                            "riau",
+                            "iced drink"
+                        ],
+                        "image": "https://mijil.id/uploads/default/original/2X/0/0739059cfa4585f7683e06f26c06e447526549bd.jpeg",
+                    "ingredients_source": null,
+
+                    "price_range_ind": "Harga bervariasi",
+                    "price_source": null,
+                    "rating": null,
+                    "rating_platform": null,
+                    "rating_source": null,
+                    "rating_note": null
+                    },
+                    {
+                        "id": "sm-028",
+                        "name": "Jus Martabe",
+                        "origin": "Sumatera Utara",
+                        "category": "Beverage",
+                        "description_eng": "A refreshing North Sumatran juice made from passion fruit and tamarillo (terong belanda), known as martabe.",
+                        "description_ind": "Minuman jus segar khas Sumatera Utara dari campuran markisa dan terong belanda, yang dikenal dengan sebutan martabe.",
+                        "ingredients_eng": [
+                            "Passion Fruit",
+                            "Tamarillo",
+                            "Sugar",
+                            "Water"
+                        ],
+                        "ingredients_ind": [
+                            "Markisa",
+                            "Terong Belanda",
+                            "Gula",
+                            "Air"
+                        ],
+                        "flavor_profile": [
+                            "Sweet",
+                            "Sour",
+                            "Authentic"
+                        ],
+                        "is_halal": true,
+                        "is_vegetarian": true,
+                        "search_keywords_ind": [
+                            "jus martabe",
+                            "markisa terong belanda",
+                            "sumatera utara"
+                        ],
+                        "search_keywords_eng": [
+                            "martabe juice",
+                            "passion fruit tamarillo juice",
+                            "north sumatra"
+                        ],
+                        "image": "https://tobaria.com/wp-content/uploads/2024/03/168459757_1700960906757485_597015597555468827_n-2-1080x675.jpg",
+                    "ingredients_source": null,
+
+                    "price_range_ind": "Harga bervariasi",
+                    "price_source": null,
+                    "rating": null,
+                    "rating_platform": null,
+                    "rating_source": null,
+                    "rating_note": null
+                    },
+                    {
+                        "id": "sm-029",
+                        "name": "Jus Pinang",
+                        "origin": "Jambi",
+                        "category": "Beverage",
+                        "description_eng": "A traditional Jambi drink made from young areca nut.",
+                        "description_ind": "Minuman tradisional khas Jambi dari buah pinang muda.",
+                        "ingredients_eng": [
+                            "Young Areca Nut",
+                            "Water",
+                            "Sugar"
+                        ],
+                        "ingredients_ind": [
+                            "Pinang Muda",
+                            "Air",
+                            "Gula"
+                        ],
+                        "flavor_profile": [
+                            "Sweet",
+                            "Authentic"
+                        ],
+                        "is_halal": true,
+                        "is_vegetarian": true,
+                        "search_keywords_ind": [
+                            "jus pinang",
+                            "jambi",
+                            "minuman"
+                        ],
+                        "search_keywords_eng": [
+                            "areca nut juice",
+                            "jambi",
+                            "drink"
+                        ],
+                        "image": "https://img-global.cpcdn.com/recipes/9ca7aef561ae27e7/680x781f0.497871_0.555425_1.00507q80/jus-pinang-khas-jambi-foto-resep-utama.jpg",
+                    "ingredients_source": null,
+
+                    "price_range_ind": "Harga bervariasi",
+                    "price_source": null,
+                    "rating": null,
+                    "rating_platform": null,
+                    "rating_source": null,
+                    "rating_note": null
+                    },
+                    {
+                        "id": "sm-030",
+                        "name": "Roco Timun",
+                        "origin": "Sumatera",
+                        "category": "Side Dish",
+                        "description_eng": "A refreshing cucumber-based dish.",
+                        "description_ind": "Hidangan berbahan timun yang segar.",
+                        "ingredients_eng": [
+                            "Cucumber",
+                            "Chili",
+                            "Salt"
+                        ],
+                        "ingredients_ind": [
+                            "Timun",
+                            "Cabai",
+                            "Garam"
+                        ],
+                        "flavor_profile": [
+                            "Fresh",
+                            "Authentic"
+                        ],
+                        "is_halal": true,
+                        "is_vegetarian": true,
+                        "search_keywords_ind": [
+                            "roco timun",
+                            "timun"
+                        ],
+                        "search_keywords_eng": [
+                            "roco timun",
+                            "cucumber"
+                        ],
+                        "image": "https://img-global.cpcdn.com/steps/d3b05e6ff08d0f43/400x400cq80/photo.jpg",
+                    "ingredients_source": null,
+
+                    "price_range_ind": "Harga bervariasi",
+                    "price_source": null,
                     "rating": null,
                     "rating_platform": null,
                     "rating_source": null,
@@ -2081,10 +1495,7 @@ const DATA_PULAU = [
                         "Rendang",
                         "Dendeng Balado",
                         "Ayam Pop",
-                        "Gulai Tunjang",
-                        "Sambal Sumatera",
-                        "Tumis Sayur",
-                        "Kerupuk Sumatera Barat"
+                        "Gulai Tunjang"
                     ],
                     "google_maps": [
                         {
@@ -2118,8 +1529,7 @@ const DATA_PULAU = [
                         "Pempek",
                         "Tekwan",
                         "Mie Celor",
-                        "Mie Kuah Sumatera Selatan",
-                        "Es Campur"
+                        "Mie Kuah Sumatera Selatan"
                     ],
                     "google_maps": [
                         {
@@ -2137,9 +1547,7 @@ const DATA_PULAU = [
                     "lokasi": "Medan",
                     "catatan": "Sering viral untuk oleh-oleh Medan yang ludes sebelum sore",
                     "cakupan_makanan": [
-                        "Bika Ambon",
-                        "Kue Basah",
-                        "Kerupuk"
+                        "Bika Ambon"
                     ],
                     "google_maps": [
                         {
@@ -2155,12 +1563,7 @@ const DATA_PULAU = [
                     "cakupan_makanan": [
                         "Mie Aceh",
                         "Ayam Tangkap",
-                        "Ikan Bakar Aceh",
-                        "Sate Aceh",
-                        "Sambal Aceh",
-                        "Es Campur Aceh",
-                        "Kue Basah Aceh",
-                        "Kerupuk Aceh"
+                        "Kue Basah Aceh"
                     ],
                     "google_maps": [
                         {
@@ -2179,9 +1582,7 @@ const DATA_PULAU = [
                     "catatan": "Viral karena kuah lempah kuningnya yang segar & mie ikannya yang khas",
                     "cakupan_makanan": [
                         "Lempah Kuning",
-                        "Ikan Bakar Kepulauan Bangka Belitung",
-                        "Mie Kuah Kepulauan Bangka Belitung",
-                        "Sate & Sambal Kepulauan Bangka Belitung"
+                        "Mie Kuah Kepulauan Bangka Belitung"
                     ],
                     "google_maps": [
                         {
@@ -2195,30 +1596,106 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Pindang Meranjat Riu / RM Begadang & Bencoolen Coffee House",
-                    "lokasi": "Bandar Lampung & Bengkulu",
+                    "nama_restoran": "Pindang Meranjat Riu / RM Begadang",
+                    "lokasi": "Bandar Lampung",
                     "catatan": "Ramai wisatawan & anak muda lokal",
                     "cakupan_makanan": [
                         "Bubur Ayam Lampung",
                         "Es Campur Lampung",
-                        "Tumis Sayur Lampung",
-                        "Kopi Khas Bengkulu",
-                        "Kopi Khas Jambi",
-                        "Tumis Sayur Bengkulu",
-                        "Nasi Goreng Jambi",
-                        "Sate Jambi",
-                        "Kerupuk Jambi/Riau/Kepulauan Riau",
-                        "Sate Kepulauan Riau",
-                        "Nasi Goreng & Es Campur Sumatera Utara"
+                        "Nasi Goreng Jambi"
                     ],
                     "google_maps": [
                         {
                             "nama_tempat": "RM Begadang Bandar Lampung",
                             "url": "https://maps.app.goo.gl/sHo1THC3dy286uAN9"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Ampalu Raya",
+                    "lokasi": "Padang",
+                    "catatan": "Rumah makan Padang dengan rating Google 4,5",
+                    "cakupan_makanan": [
+                        "Asam Padeh"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Ampalu Raya Ulak Karang",
+                            "url": "https://www.google.com/maps/place/?q=place_id:ChIJRZfmosq41C8RMBf2GQJ--sg"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sarinande Tempo Doeloe Restaurant",
+                    "lokasi": "Palembang",
+                    "catatan": "Restoran masakan khas Palembang, rating Google 4,5",
+                    "cakupan_makanan": [
+                        "Malbi"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Sarinande Tempo Doeloe",
+                            "url": "https://www.google.com/maps/place/?q=place_id:ChIJp90L8Hl2Oy4R07vIjYGeES0"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Pindang Musi Rawas",
+                    "lokasi": "Palembang",
+                    "catatan": "Restoran pindang khas Palembang, rating Google 4,5",
+                    "cakupan_makanan": [
+                        "Tempoyak"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Pindang Musi Rawas Palembang",
+                            "url": "https://www.google.com/maps/place/?q=place_id:ChIJudIIQLZ1Oy4RuhKh0js2Q4A"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Teh Talua Uncu Original & Teh Talua Monok",
+                    "lokasi": "Padang",
+                    "catatan": "Kedai teh talua di Padang, rating Google 4,5 ke atas",
+                    "cakupan_makanan": [
+                        "Teh Talua"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Teh Talua Uncu Original",
+                            "url": "https://www.google.com/maps/place/?q=place_id:ChIJ3zxua42_1C8Ror3DtoF_xUY"
                         },
                         {
-                            "nama_tempat": "Bencoolen Coffee House",
-                            "url": "https://maps.app.goo.gl/eXsvAD7KWpnhmUoh6"
+                            "nama_tempat": "Teh Talua Monok",
+                            "url": "https://www.google.com/maps/place/?q=place_id:ChIJAdyEyVLH1C8RQXaymE3LyHA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Mr.kee Juice Toko Markisa Oleh-Oleh Medan",
+                    "lokasi": "Medan",
+                    "catatan": "Toko jus dan oleh-oleh markisa di Medan",
+                    "cakupan_makanan": [
+                        "Jus Martabe"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Mr.kee Juice Medan",
+                            "url": "https://www.google.com/maps/place/?q=place_id:ChIJccphsrMxMTARnRUEwGYFTU0"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Jus Pinang Muda",
+                    "lokasi": "Jambi",
+                    "catatan": "Kedai jus pinang muda di Jambi",
+                    "cakupan_makanan": [
+                        "Jus Pinang"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Jus Pinang Muda Jambi",
+                            "url": "https://www.google.com/maps/place/?q=place_id:ChIJg5DZJ7SIJS4Rhwo8Ae--m2g"
                         }
                     ]
                 }
