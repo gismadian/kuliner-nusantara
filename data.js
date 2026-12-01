@@ -123,7 +123,7 @@ const DATA_PULAU = [
                             "thick gravy satay",
                             "west sumatera"
                         ],
-                        "image": "https://asset.kompas.com/crops/hCbVquVhkYe2q3RO7e6CSH2XUH0=/0x0:1000x667/1200x800/data/photo/2021/03/28/60607a72127cd.jpg",
+                        "image": "https://www.dapurkintamani.com/wp-content/uploads/2021/12/sate-padang-sapi.webp",
                     "price_range_ind": "Rp17.000 - Rp40.000",
                     "price_source": "https://www.liputan6.com/lifestyle/read/3967713/kuliner-malam-jumat-daging-empuk-dan-bumbu-khas-jadi-andalan-sate-padang-takana-juo",
                     "rating": 4.4,
@@ -175,7 +175,7 @@ const DATA_PULAU = [
                             "south sumatera",
                             "cuko sauce"
                         ],
-                        "image": "https://wiratech.co.id/cara-membuat-pempek/",
+                        "image": "https://www.indonesia.travel/contentassets/bc087a85bd5e4ea68d0d8e619dde305e/pempek.jpg",
                     "price_range_ind": "Rp10.000 - Rp25.000",
                     "price_source": "https://www.detik.com/sumbagsel/kuliner/d-7122988/heboh-pempek-5-biji-rp-119-ribu-berapa-harga-standar-di-palembang",
                     "rating": 4,
@@ -225,7 +225,7 @@ const DATA_PULAU = [
                             "north sumatera",
                             "pandan cake"
                         ],
-                        "image": "https://blog.tokowahab.com/resep-bika-ambon-istimewa-dengan-cara-memasaknya/",
+                        "image": "https://pariwisatasumut.com/assets/images/news/bika-ambon-oleh%E2%80%93oleh-khas-dari-medan.jpg",
                     "price_range_ind": "Harga bervariasi",
                     "price_source": null,
                     "rating": 3.9,
@@ -618,7 +618,7 @@ const DATA_PULAU = [
                             "traditional",
                             "padang"
                         ],
-                        "image": "https://blog.tokowahab.com/resep-gulai-tunjang-enak-asli-minang/",
+                        "image": "https://cdn-jpr.jawapos.com/images/9/2026/05/27/resep-gulai-tunjang-kikil-khas-minang-dengan-kuah-santan-gurih-pedas-simak-bahan-cara-membuat-dan-tips-agar-kikil-empuk-dan-lezat-chatgpt-lV7cL.webp",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Gulai",
 
                     "price_range_ind": "Harga bervariasi",
