@@ -6,7 +6,8 @@ export function getMenuById(id) {
         if (item) {
             return {
                 ...item,
-                pulau : pulau.nama
+                pulau : pulau.nama,
+                restoran: getRestoranByMenu(item.name, pulau.nama)
             }
         }
     }
@@ -83,3 +84,43 @@ export function searchMenu(keyword = "") {
             item.ingredients_ind?.join("").toLocaleLowerCase().includes(lower)
     );
 } 
+
+export function getRestoranByMenu(menuName, pulauName) {
+    if (!menuName) return []
+    const targetMenu = menuName.toLowerCase().trim()
+
+    // Fokus ke pulau tempat makanan berasal agar lebih cepat & akurat
+    const targetIslands = pulauName
+        ? DATA_PULAU.filter((p) => p.nama === pulauName)
+        : DATA_PULAU
+
+    return targetIslands.flatMap((pulau) => {
+        // Gabungkan daftar halal & non_halal sambil menandai statusnya
+        const halalList = (pulau.restoran?.halal || []).map((resto) => ({
+            ...resto,
+            is_halal: true,
+        }))
+        const nonHalalList = (pulau.restoran?.non_halal || []).map((resto) => ({
+            ...resto,
+            is_halal: false,
+        }))
+
+        // Ambil restoran yang cakupan_makanan-nya berisi nama makanan ini,
+        // lalu pecah per google_maps agar 1 tempat = 1 card
+        return [...halalList, ...nonHalalList]
+            .filter((resto) =>
+                resto.cakupan_makanan?.some(
+                    (makanan) => makanan.toLowerCase().trim().includes(targetMenu)
+                )
+            )
+            .flatMap((resto) =>
+                resto.google_maps?.length > 0
+                    ? resto.google_maps.map((map) => ({
+                          ...resto,
+                          nama_tempat: map.nama_tempat,
+                          map_url: map.url,
+                      }))
+                    : [{ ...resto, nama_tempat: resto.nama_restoran, map_url: null }]
+            )
+    })
+}

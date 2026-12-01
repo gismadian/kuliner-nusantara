@@ -2485,7 +2485,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Pempek Beringin & Mie Celor 26 Ilir H.M. Syafei",
+                    "nama_restoran": "Pempek Bringin Palembang",
                     "lokasi": "Palembang",
                     "catatan": "Wajib mampir wisatawan & viral di TikTok, antre panjang tiap akhir pekan",
                     "cakupan_makanan": [
@@ -2499,7 +2499,21 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Pempek Bringin Palembang",
                             "url": "https://maps.app.goo.gl/Fup6TczU1EVMTCyBA"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Mie Celor 26 Ilir H.M Syafei",
+                    "lokasi": "Palembang",
+                    "catatan": "Wajib mampir wisatawan & viral di TikTok, antre panjang tiap akhir pekan",
+                    "cakupan_makanan": [
+                        "Pempek",
+                        "Tekwan",
+                        "Mie Celor",
+                        "Mie Kuah Sumatera Selatan",
+                        "Es Campur"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Mie Celor 26 Ilir H.M Syafei",
                             "url": "https://maps.app.goo.gl/3eqUDnwT4bznGqsAA"
@@ -2523,7 +2537,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Mie Razali & Ayam Tangkap Atjeh Rayeuk",
+                    "nama_restoran": "Mie Razali",
                     "lokasi": "Banda Aceh",
                     "catatan": "Selalu masuk daftar kuliner wajib Aceh di medsos, ramai dari pagi sampai malam",
                     "cakupan_makanan": [
@@ -2540,7 +2554,24 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Mie Razali",
                             "url": "https://maps.app.goo.gl/HTsvSDatvyfiJxi56"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Ayam & Bebek Tangkap Atjeh Rayeuk",
+                    "lokasi": "Banda Aceh",
+                    "catatan": "Selalu masuk daftar kuliner wajib Aceh di medsos, ramai dari pagi sampai malam",
+                    "cakupan_makanan": [
+                        "Mie Aceh",
+                        "Ayam Tangkap",
+                        "Ikan Bakar Aceh",
+                        "Sate Aceh",
+                        "Sambal Aceh",
+                        "Es Campur Aceh",
+                        "Kue Basah Aceh",
+                        "Kerupuk Aceh"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Ayam & Bebek Tangkap Atjeh Rayeuk",
                             "url": "https://maps.app.goo.gl/EgbubJxE2P7BhLjA8"
@@ -2548,7 +2579,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "RM Lempah Kuning Muara & Mie Koba Iskandar",
+                    "nama_restoran": "Lempah Kuning Muara",
                     "lokasi": "Bangka Belitung",
                     "catatan": "Viral karena kuah lempah kuningnya yang segar & mie ikannya yang khas",
                     "cakupan_makanan": [
@@ -2561,7 +2592,20 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Lempah Kuning Muara",
                             "url": "https://maps.app.goo.gl/qyeEFdGVqhkb8iCW8"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Mie Koba Iskandar",
+                    "lokasi": "Bangka Belitung",
+                    "catatan": "Viral karena kuah lempah kuningnya yang segar & mie ikannya yang khas",
+                    "cakupan_makanan": [
+                        "Lempah Kuning",
+                        "Ikan Bakar Kepulauan Bangka Belitung",
+                        "Mie Kuah Kepulauan Bangka Belitung",
+                        "Sate & Sambal Kepulauan Bangka Belitung"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Mie Koba Iskandar",
                             "url": "https://maps.app.goo.gl/LLMGG5mdLboEJHSFA"
@@ -2569,7 +2613,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Pindang Meranjat Riu / RM Begadang & Bencoolen Coffee House",
+                    "nama_restoran": "RM Begadang Bandar Lampung",
                     "lokasi": "Bandar Lampung & Bengkulu",
                     "catatan": "Ramai wisatawan & anak muda lokal",
                     "cakupan_makanan": [
@@ -2589,7 +2633,27 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "RM Begadang Bandar Lampung",
                             "url": "https://maps.app.goo.gl/sHo1THC3dy286uAN9"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Bencoolen Coffee House",
+                    "lokasi": "Bandar Lampung & Bengkulu",
+                    "catatan": "Ramai wisatawan & anak muda lokal",
+                    "cakupan_makanan": [
+                        "Bubur Ayam Lampung",
+                        "Es Campur Lampung",
+                        "Tumis Sayur Lampung",
+                        "Kopi Khas Bengkulu",
+                        "Kopi Khas Jambi",
+                        "Tumis Sayur Bengkulu",
+                        "Nasi Goreng Jambi",
+                        "Sate Jambi",
+                        "Kerupuk Jambi/Riau/Kepulauan Riau",
+                        "Sate Kepulauan Riau",
+                        "Nasi Goreng & Es Campur Sumatera Utara"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Bencoolen Coffee House",
                             "url": "https://maps.app.goo.gl/eXsvAD7KWpnhmUoh6"
@@ -5079,7 +5143,7 @@ const DATA_PULAU = [
         "restoran": {
             "halal": [
                 {
-                    "nama_restoran": "Gudeg Yu Djum & Sate Klathak Pak Pong",
+                    "nama_restoran": "Gudeg Yu Djum",
                     "lokasi": "Yogyakarta",
                     "catatan": "Kuliner legendaris wajib wisatawan Jogja, selalu ramai antrean & langganan review food vlogger",
                     "cakupan_makanan": [
@@ -5095,7 +5159,23 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Gudeg Yu Djum",
                             "url": "https://maps.app.goo.gl/1XSZ2i1AxXdJ24B87"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sate Klathak Pak Pong",
+                    "lokasi": "Yogyakarta",
+                    "catatan": "Kuliner legendaris wajib wisatawan Jogja, selalu ramai antrean & langganan review food vlogger",
+                    "cakupan_makanan": [
+                        "Gudeg",
+                        "Mangut Lele",
+                        "Sate Klatak",
+                        "Sate Daerah Istimew Yogyakarta",
+                        "Ayam Bakar DI Yogyakarta",
+                        "Tumis Sayur DI Yogyakarta",
+                        "Nasi Goreng DI Yogyakarta"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Sate Klathak Pak Pong",
                             "url": "https://maps.app.goo.gl/KxsNSdJmrMCADeMY8"
@@ -5103,7 +5183,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Nasi Liwet Bu Wongso Lemu & Sate Kambing Tambak Segaran",
+                    "nama_restoran": "Nasi Liwet Bu Wongso Lemu",
                     "lokasi": "Surakarta/Solo, Jawa Tengah",
                     "catatan": "Ikon kuliner malam dan sate buntel paling viral di Solo, langganan pejabat hingga artis",
                     "cakupan_makanan": [
@@ -5118,7 +5198,22 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Nasi Liwet Bu Wongso Lemu",
                             "url": "https://maps.app.goo.gl/Eekzi7La4j4ztmzu5"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sate Kambing Tambak Segaran",
+                    "lokasi": "Surakarta/Solo, Jawa Tengah",
+                    "catatan": "Ikon kuliner malam dan sate buntel paling viral di Solo, langganan pejabat hingga artis",
+                    "cakupan_makanan": [
+                        "Nasi Liwet Solo",
+                        "Tongseng",
+                        "Mie Kuah Jawa Tengah",
+                        "Kue Basah Jawa Tengah",
+                        "Sambal Jawa Tengah",
+                        "Kopi Khas Jawa Tengah"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Sate Kambing Tambak Segaran",
                             "url": "https://maps.app.goo.gl/GxQPwR2NcesWcmyz5"
@@ -5140,7 +5235,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Rawon Setan-Embong Malang, Soto Ayam Lamongan Cak Har, & Rujak Cingur Ahmad Jais",
+                    "nama_restoran": "Rawon Setan-Embong Malang",
                     "lokasi": "Surabaya, Jawa Timur",
                     "catatan": "Trio kuliner Surabaya paling ikonik dan sering masuk liputan TV & vlog, tidak pernah sepi pembeli",
                     "cakupan_makanan": [
@@ -5157,11 +5252,45 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Rawon Setan-Embong Malang",
                             "url": "https://maps.app.goo.gl/aPKVijPoFpBJHsaTA"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Soto Ayam Lamongan Cak HAR",
+                    "lokasi": "Surabaya, Jawa Timur",
+                    "catatan": "Trio kuliner Surabaya paling ikonik dan sering masuk liputan TV & vlog, tidak pernah sepi pembeli",
+                    "cakupan_makanan": [
+                        "Rawon",
+                        "Soto Lamongan",
+                        "Tahu Tek",
+                        "Rujak Cingur",
+                        "Bubur Ayam Jawa Timur",
+                        "Nasi Goreng Jawa Timur",
+                        "Kerupuk Jawa Timur",
+                        "Sambal Jawa Timur"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Soto Ayam Lamongan Cak HAR",
                             "url": "https://maps.app.goo.gl/NKjwnJetEshApod1A"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Rujak Cingur Ahmad Jais",
+                    "lokasi": "Surabaya, Jawa Timur",
+                    "catatan": "Trio kuliner Surabaya paling ikonik dan sering masuk liputan TV & vlog, tidak pernah sepi pembeli",
+                    "cakupan_makanan": [
+                        "Rawon",
+                        "Soto Lamongan",
+                        "Tahu Tek",
+                        "Rujak Cingur",
+                        "Bubur Ayam Jawa Timur",
+                        "Nasi Goreng Jawa Timur",
+                        "Kerupuk Jawa Timur",
+                        "Sambal Jawa Timur"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Rujak Cingur Ahmad Jais",
                             "url": "https://maps.app.goo.gl/hZiNg3HcJqyY7qid7"
@@ -5169,7 +5298,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Batagor Kingsley & Empal Gentong Haji Apud",
+                    "nama_restoran": "Batagor Kingsley",
                     "lokasi": "Bandung & Cirebon, Jawa Barat",
                     "catatan": "Destinasi kuliner wajib akhir pekan di Bandung dan Cirebon, antrean panjang terutama saat musim liburan",
                     "cakupan_makanan": [
@@ -5184,7 +5313,22 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Batagor Kingsley",
                             "url": "https://maps.app.goo.gl/7T9MT9Roa8XKKK2j8"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Empal Asem Empal Gentong Haji Apud",
+                    "lokasi": "Bandung & Cirebon, Jawa Barat",
+                    "catatan": "Destinasi kuliner wajib akhir pekan di Bandung dan Cirebon, antrean panjang terutama saat musim liburan",
+                    "cakupan_makanan": [
+                        "Batagor",
+                        "Seblak",
+                        "Empal Gentong",
+                        "Bubur Ayam Jawa Barat",
+                        "Sate Jawa Barat",
+                        "Kopi Khas Jawa Barat"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Empal Asem Empal Gentong Haji Apud",
                             "url": "https://maps.app.goo.gl/uAHjXYhNCqM8fLwk6"
@@ -5192,7 +5336,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Kerak Telor Menteng & Bandar Djakarta (DKI Jakarta) serta Rumah Makan Khas Banten",
+                    "nama_restoran": "Bandar Djakarta Ancol",
                     "lokasi": "DKI Jakarta & Serang, Banten",
                     "catatan": "Spot kuliner seafood & hidangan khas Betawi-Banten paling populer dan ramai keluarga setiap hari",
                     "cakupan_makanan": [
@@ -5214,7 +5358,29 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Bandar Djakarta Ancol",
                             "url": "https://maps.app.goo.gl/za6czB3QDHds71bG6"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sate Bandeng Bekakak Hj. Mariyam",
+                    "lokasi": "DKI Jakarta & Serang, Banten",
+                    "catatan": "Spot kuliner seafood & hidangan khas Betawi-Banten paling populer dan ramai keluarga setiap hari",
+                    "cakupan_makanan": [
+                        "Kerak Telor",
+                        "Ikan Bakar DKI Jakarta",
+                        "Es Campur DKI Jakarta",
+                        "Tumis Sayur DKI Jakarta",
+                        "Kerupuk DKI Jakarta",
+                        "Sambal DKI Jakarta",
+                        "Bubur Ayam Banten",
+                        "Ayam Bakar Banten",
+                        "Nasi Goreng Banten",
+                        "Tumis Sayur Banten",
+                        "Kue Basah Banten",
+                        "Kerupuk Banten",
+                        "Sambal Banten"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Sate Bandeng Bekakak Hj. Mariyam",
                             "url": "https://maps.app.goo.gl/goC1JJVJbuf99eZC7"
@@ -5224,7 +5390,7 @@ const DATA_PULAU = [
             ],
             "non_halal": [
                 {
-                    "nama_restoran": "Lumpia Semarang (Versi Non-Halal) & Sate Babi Tambak Segaran",
+                    "nama_restoran": "Waroeng Semawis",
                     "lokasi": "Semarang & Solo, Jawa Tengah",
                     "catatan": "Sate babi legendaris di Solo dan pusat kuliner malam Pecinan Semarang yang selalu ramai dikunjungi",
                     "cakupan_makanan": [
@@ -5238,7 +5404,21 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Waroeng Semawis",
                             "url": "https://maps.app.goo.gl/7XEGtrzJnHhKFWJh8"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sate Babi Asli Tambaksegaran",
+                    "lokasi": "Semarang & Solo, Jawa Tengah",
+                    "catatan": "Sate babi legendaris di Solo dan pusat kuliner malam Pecinan Semarang yang selalu ramai dikunjungi",
+                    "cakupan_makanan": [
+                        "Lumpia Semarang (varian isian babi)",
+                        "Mie Kuah Jawa Tengah (Bakmi Babi/Pangsit)",
+                        "Sate Babi (adaptasi menu sate Jawa Tengah)",
+                        "Sambal Jawa Tengah",
+                        "Kopi Khas Jawa Tengah"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Sate Babi Asli Tambaksegaran",
                             "url": "https://maps.app.goo.gl/xXx1FqtwPgByVe148"
@@ -5246,7 +5426,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Sate Babi Podjok & Rumah Makan Non-Halal Yogyakarta",
+                    "nama_restoran": "Sate Babi Jalanan Yogyakarta",
                     "lokasi": "Yogyakarta, DI Yogyakarta",
                     "catatan": "Hidden gem kuliner malam non-halal paling hits di Jogja, sering viral di media sosial",
                     "cakupan_makanan": [
@@ -5258,7 +5438,19 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Sate Babi Jalanan Yogyakarta",
                             "url": "https://maps.app.goo.gl/oeBtvhSxsgU2ttXU7"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Bakmi nCek Dhian",
+                    "lokasi": "Yogyakarta, DI Yogyakarta",
+                    "catatan": "Hidden gem kuliner malam non-halal paling hits di Jogja, sering viral di media sosial",
+                    "cakupan_makanan": [
+                        "Sate DI Yogyakarta (Sate Babi)",
+                        "Nasi Goreng DI Yogyakarta (Nasi Goreng Babi/Lapciong)",
+                        "Tumis Sayur DI Yogyakarta (Ca Sayur Babi)"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Bakmi nCek Dhian",
                             "url": "https://maps.app.goo.gl/amrDc9wGiA8mxQ4V6"
@@ -5283,7 +5475,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Kuliner Non-Halal Cibadak / Sudirman Street & Cirebon",
+                    "nama_restoran": "Imah Babi",
                     "lokasi": "Bandung & Cirebon, Jawa Barat",
                     "catatan": "Pusat wisata kuliner malam non-halal paling ramai di Bandung dan Cirebon, penuh tiap akhir pekan",
                     "cakupan_makanan": [
@@ -5295,7 +5487,19 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Imah Babi",
                             "url": "https://maps.app.goo.gl/is3ebcQmUCj8esmD9"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Kantin Suka Mampir",
+                    "lokasi": "Bandung & Cirebon, Jawa Barat",
+                    "catatan": "Pusat wisata kuliner malam non-halal paling ramai di Bandung dan Cirebon, penuh tiap akhir pekan",
+                    "cakupan_makanan": [
+                        "Sate Jawa Barat (Sate Babi Cibadak)",
+                        "Bubur Ayam Jawa Barat (Bubur Babi/Tionghoa)",
+                        "Kopi Khas Jawa Barat"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Kantin Suka Mampir",
                             "url": "https://maps.app.goo.gl/XwuoJviVxeSfRuKz7"
@@ -7767,7 +7971,7 @@ const DATA_PULAU = [
         "restoran": {
             "halal": [
                 {
-                    "nama_restoran": "Soto Banjar Bang Amat & Lontong Orari",
+                    "nama_restoran": "Soto Banjar Bang Amat",
                     "lokasi": "Banjarmasin, Kalimantan Selatan",
                     "catatan": "Kuliner paling ikonik di Banjarmasin dengan pemandangan tepi sungai, selalu penuh wisatawan & vlogger",
                     "cakupan_makanan": [
@@ -7786,7 +7990,26 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Soto Banjar Bang Amat",
                             "url": "https://maps.app.goo.gl/SCVcAXitsnDrg3838"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Lontong Orari Banjarmasin",
+                    "lokasi": "Banjarmasin, Kalimantan Selatan",
+                    "catatan": "Kuliner paling ikonik di Banjarmasin dengan pemandangan tepi sungai, selalu penuh wisatawan & vlogger",
+                    "cakupan_makanan": [
+                        "Soto Banjar",
+                        "Soto Kalimantan Selatan",
+                        "Ketupat Kandangan",
+                        "Nasi Kuning Banjar",
+                        "Ayam Masak Habang",
+                        "Ayam Bakar Manday Sambal Seruit",
+                        "Bingka Barantai",
+                        "Bubur Ayam Kalimantan Selatan",
+                        "Mie Kuah Kalimantan Selatan",
+                        "Kerupuk Kalimantan Selatan"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Lontong Orari Banjarmasin",
                             "url": "https://maps.app.goo.gl/NQ1F5uTCGxfxakpP8"
@@ -7794,7 +8017,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Restoran Dandito & RM Banjar / Kutai Samarinda",
+                    "nama_restoran": "Dandito Restaurant",
                     "lokasi": "Balikpapan & Samarinda, Kalimantan Timur",
                     "catatan": "Terkenal sebagai restoran kepiting soka dan masakan khas Kaltim paling populer, wajib reservasi saat jam makan",
                     "cakupan_makanan": [
@@ -7813,7 +8036,26 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Dandito Restaurant",
                             "url": "https://maps.app.goo.gl/HGyquK8x2nKvSYU58"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Ayam Canton Samarinda Diponegoro",
+                    "lokasi": "Balikpapan & Samarinda, Kalimantan Timur",
+                    "catatan": "Terkenal sebagai restoran kepiting soka dan masakan khas Kaltim paling populer, wajib reservasi saat jam makan",
+                    "cakupan_makanan": [
+                        "Kepiting Soka",
+                        "Amplang",
+                        "Ayam Cincane",
+                        "Gence Ruan",
+                        "Ikan Bakar Kalimantan Timur",
+                        "Soto Kalimantan Timur",
+                        "Es Campur Kalimantan Timur",
+                        "Kue Basah Kalimantan Timur",
+                        "Kopi Khas Kalimantan Timur",
+                        "Kerupuk Kalimantan Timur"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Ayam Canton Samarinda Diponegoro",
                             "url": "https://maps.app.goo.gl/Pjm4h78dDBFv1DcJ6"
@@ -7821,7 +8063,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Pondok Pengkang Peniti & Choipan A Hin / Bubur Pedas Pa' Ngah",
+                    "nama_restoran": "Pondok Pengkang Peniti",
                     "lokasi": "Pontianak & Singkawang, Kalimantan Barat",
                     "catatan": "Destinasi kuliner paling viral di Pontianak dan Singkawang, selalu ramai pengunjung dari pagi hingga malam",
                     "cakupan_makanan": [
@@ -7836,7 +8078,22 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Pondok Pengkang Peniti",
                             "url": "https://maps.app.goo.gl/KVLWFQcAqBnKEDBe6"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Choi Pan Tho Ce “Cabang Kawasan Tradisional Marga Tjhia”",
+                    "lokasi": "Pontianak & Singkawang, Kalimantan Barat",
+                    "catatan": "Destinasi kuliner paling viral di Pontianak dan Singkawang, selalu ramai pengunjung dari pagi hingga malam",
+                    "cakupan_makanan": [
+                        "Pengkang",
+                        "Choi Pan",
+                        "Bubur Pedas",
+                        "Soto Kalimantan Barat",
+                        "Bubur Ayam Kalimantan Barat",
+                        "Es Campur Kalimantan Barat"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Choi Pan Tho Ce “Cabang Kawasan Tradisional Marga Tjhia”",
                             "url": "https://maps.app.goo.gl/xjbEDdEDmgG5P7P97"
@@ -7887,7 +8144,7 @@ const DATA_PULAU = [
             ],
             "non_halal": [
                 {
-                    "nama_restoran": "Choi Pan Asiang & Bakmi Kepiting/Babi Pontianak",
+                    "nama_restoran": "A Hin Chai Kue Panas Siam",
                     "lokasi": "Pontianak & Singkawang, Kalimantan Barat",
                     "catatan": "Kuliner legendaris Pontianak yang selalu masuk vlog wisata kuliner, antrean panjang sejak pagi",
                     "cakupan_makanan": [
@@ -7900,7 +8157,20 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "A Hin Chai Kue Panas Siam",
                             "url": "https://maps.app.goo.gl/9kzJzEpFEoXW48HE6"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Oukie Bakmi Kepiting",
+                    "lokasi": "Pontianak & Singkawang, Kalimantan Barat",
+                    "catatan": "Kuliner legendaris Pontianak yang selalu masuk vlog wisata kuliner, antrean panjang sejak pagi",
+                    "cakupan_makanan": [
+                        "Choi Pan (varian bengkuang/kucai dengan ebi dan minyak bawang/lemak babi)",
+                        "Mie Kuah Kalimantan Barat (Bakmi Babi/Pangsit)",
+                        "Nasi Goreng Kalimantan Barat (Nasi Goreng Babi/Lapciong)",
+                        "Es Campur Kalimantan Barat"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Oukie Bakmi Kepiting",
                             "url": "https://maps.app.goo.gl/P293YNUSduyNoGwe8"
@@ -7941,7 +8211,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "RM Babi Panggang & Kuliner Tionghoa Samarinda / Balikpapan",
+                    "nama_restoran": "Depot Miki",
                     "lokasi": "Kalimantan Timur",
                     "catatan": "Kedai legendaris di Balikpapan dan Samarinda yang viral untuk hidangan babi panggang & nasi campur Tionghoa",
                     "cakupan_makanan": [
@@ -7954,7 +8224,20 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Depot Miki",
                             "url": "https://maps.app.goo.gl/2XF53cWQeKorZm3o6"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Depot Ahoy",
+                    "lokasi": "Kalimantan Timur",
+                    "catatan": "Kedai legendaris di Balikpapan dan Samarinda yang viral untuk hidangan babi panggang & nasi campur Tionghoa",
+                    "cakupan_makanan": [
+                        "Nasi Goreng Kalimantan Timur",
+                        "Mie Kuah Kalimantan Timur",
+                        "Tumis Sayur",
+                        "Kopi Khas Kalimantan Timur (Kedai Kopi Tionghoa Non-Halal)"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Depot Ahoy",
                             "url": "https://maps.app.goo.gl/pwE99DoLQeZcPscN6"
@@ -10417,7 +10700,7 @@ const DATA_PULAU = [
         "restoran": {
             "halal": [
                 {
-                    "nama_restoran": "Coto Nusantara, Pallubasa Serigala & Sop Saudara Irian",
+                    "nama_restoran": "Coto Nusantara Makassar",
                     "lokasi": "Makassar",
                     "catatan": "Tiga kuliner Makassar paling viral dan tidak pernah sepi pengunjung, Sop Saudara Irian bahkan buka 24 jam",
                     "cakupan_makanan": [
@@ -10431,11 +10714,39 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Coto Nusantara Makassar",
                             "url": "https://maps.app.goo.gl/cXkNkQGbkpAnLopP8"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Pallubasa Serigala Makassar",
+                    "lokasi": "Makassar",
+                    "catatan": "Tiga kuliner Makassar paling viral dan tidak pernah sepi pengunjung, Sop Saudara Irian bahkan buka 24 jam",
+                    "cakupan_makanan": [
+                        "Coto Makassar",
+                        "Pallubasa",
+                        "Sop Saudara",
+                        "Kopi Khas Sulawesi Selatan",
+                        "Bubur Ayam Sulawesi Selatan"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Pallubasa Serigala Makassar",
                             "url": "https://maps.app.goo.gl/gLfLWshSrwnSDcpj8"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sop Saudara Irian Makassar",
+                    "lokasi": "Makassar",
+                    "catatan": "Tiga kuliner Makassar paling viral dan tidak pernah sepi pengunjung, Sop Saudara Irian bahkan buka 24 jam",
+                    "cakupan_makanan": [
+                        "Coto Makassar",
+                        "Pallubasa",
+                        "Sop Saudara",
+                        "Kopi Khas Sulawesi Selatan",
+                        "Bubur Ayam Sulawesi Selatan"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Sop Saudara Irian Makassar",
                             "url": "https://maps.app.goo.gl/V4iP41NL9dUqG5x67"
@@ -10443,7 +10754,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "RM Muda Mudi & Es Pisang Ijo Bravo",
+                    "nama_restoran": "RM Muda Mudi Makassar",
                     "lokasi": "Makassar",
                     "catatan": "Sangat terkenal di medsos, langganan antre untuk jalangkote & es pisang ijo terenak",
                     "cakupan_makanan": [
@@ -10456,7 +10767,20 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "RM Muda Mudi Makassar",
                             "url": "https://maps.app.goo.gl/DFk5v4fy8VJQxqCV9"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Es Pisang Ijo Bravo Makassar",
+                    "lokasi": "Makassar",
+                    "catatan": "Sangat terkenal di medsos, langganan antre untuk jalangkote & es pisang ijo terenak",
+                    "cakupan_makanan": [
+                        "Jalangkote",
+                        "Es Pisang Ijo",
+                        "Mie Titi (tersedia juga di Mie Titi Boulevard)",
+                        "Ayam Goreng Sulawesi"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Es Pisang Ijo Bravo Makassar",
                             "url": "https://maps.app.goo.gl/cHQgnP2QQzSSbgi56"
@@ -10464,7 +10788,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "RM Wakeke Tinutuan, RM Bakar Rica & Christine Klappertaart",
+                    "nama_restoran": "RM Wakeke Tinutuan Manado",
                     "lokasi": "Manado",
                     "catatan": "Destinasi wajib food vlogger saat ke Manado, selalu ramai",
                     "cakupan_makanan": [
@@ -10484,11 +10808,51 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "RM Wakeke Tinutuan Manado",
                             "url": "https://maps.app.goo.gl/2ScgnVhfwU731qtj8"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Bakar Rica Manado",
+                    "lokasi": "Manado",
+                    "catatan": "Destinasi wajib food vlogger saat ke Manado, selalu ramai",
+                    "cakupan_makanan": [
+                        "Tinutuan",
+                        "Ikan Woku Belanga",
+                        "Ikan Bakar Rica",
+                        "Ayam Rica-Rica",
+                        "Klappertaart",
+                        "Ikan Bakar Sulawesi Utara",
+                        "Nasi Goreng Sulawesi Utara",
+                        "Bubur Ayam Sulawesi Utara",
+                        "Tumis Sayur Sulawesi Utara",
+                        "Sambal Sulawesi Utara",
+                        "Es Campur Sulawesi Utara"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "RM Bakar Rica Manado",
                             "url": "https://maps.app.goo.gl/QQanau58ukvQfD5o7"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Christine Klappertaart Manado",
+                    "lokasi": "Manado",
+                    "catatan": "Destinasi wajib food vlogger saat ke Manado, selalu ramai",
+                    "cakupan_makanan": [
+                        "Tinutuan",
+                        "Ikan Woku Belanga",
+                        "Ikan Bakar Rica",
+                        "Ayam Rica-Rica",
+                        "Klappertaart",
+                        "Ikan Bakar Sulawesi Utara",
+                        "Nasi Goreng Sulawesi Utara",
+                        "Bubur Ayam Sulawesi Utara",
+                        "Tumis Sayur Sulawesi Utara",
+                        "Sambal Sulawesi Utara",
+                        "Es Campur Sulawesi Utara"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Christine Klappertaart Manado",
                             "url": "https://maps.app.goo.gl/G25R6gShz5e8rf4Q6"
@@ -10496,7 +10860,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "RM Meranti & RM Kapurung Khas Palopo",
+                    "nama_restoran": "RM Meranti Gorontalo",
                     "lokasi": "Gorontalo & Palopo/Kendari",
                     "catatan": "Populer dan ramai untuk menu binte biluhuta & kapurung",
                     "cakupan_makanan": [
@@ -10514,7 +10878,25 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "RM Meranti Gorontalo",
                             "url": "https://maps.app.goo.gl/YxxqLfbcotKPk1vJ8"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Kapurung Khas Palopo",
+                    "lokasi": "Gorontalo & Palopo/Kendari",
+                    "catatan": "Populer dan ramai untuk menu binte biluhuta & kapurung",
+                    "cakupan_makanan": [
+                        "Binte Biluhuta",
+                        "Ayam Bakar Gorontalo",
+                        "Sate Gorontalo",
+                        "Mie Kuah Gorontalo",
+                        "Nasi Goreng Gorontalo",
+                        "Es Campur Gorontalo",
+                        "Kue Basah Gorontalo",
+                        "Kapurung",
+                        "Soto/Sate/Es Campur/Kopi/Kerupuk Sulawesi Tenggara"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "RM Kapurung Khas Palopo",
                             "url": "https://maps.app.goo.gl/y71MiGgLbbpTrUKy5"
@@ -10522,7 +10904,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Kaledo Stereo & RM Khas Mandar",
+                    "nama_restoran": "Kaledo Stereo Palu",
                     "lokasi": "Palu & Mamuju",
                     "catatan": "Kaledo Stereo adalah tempat makan Kaledo paling terkenal dan ramai di Palu",
                     "cakupan_makanan": [
@@ -10534,7 +10916,19 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Kaledo Stereo Palu",
                             "url": "https://maps.app.goo.gl/FjjkQLuCTyMqt6996"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Khas Mandar Mamuju",
+                    "lokasi": "Palu & Mamuju",
+                    "catatan": "Kaledo Stereo adalah tempat makan Kaledo paling terkenal dan ramai di Palu",
+                    "cakupan_makanan": [
+                        "Kaledo",
+                        "Tumis Sayur/Sambal/Es Campur/Kopi Sulawesi Tengah",
+                        "Ikan Bakar/Sate/Bubur Ayam/Nasi Goreng/Es Campur/Kue Basah/Kerupuk Sulawesi Barat"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "RM Khas Mandar Mamuju",
                             "url": "https://maps.app.goo.gl/JZ9EdztwM9eD1KrM8"
@@ -13008,7 +13402,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Rumah Laut Cafe & Restoran & RM Sendok Garpu",
+                    "nama_restoran": "Rumah Laut Cafe & Restoran Jayapura",
                     "lokasi": "Jayapura",
                     "catatan": "Hits dan ramai di Jayapura untuk seafood bakar & masakan Nusantara/Papua",
                     "cakupan_makanan": [
@@ -13025,7 +13419,24 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Rumah Laut Cafe & Restoran Jayapura",
                             "url": "https://maps.app.goo.gl/LTFbtAEWjvgfDGdc9"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Sendok Garpu Jayapura",
+                    "lokasi": "Jayapura",
+                    "catatan": "Hits dan ramai di Jayapura untuk seafood bakar & masakan Nusantara/Papua",
+                    "cakupan_makanan": [
+                        "Ikan Bakar Manokwari",
+                        "Ayam Goreng Mambri",
+                        "Sate Papua",
+                        "Bubur Ayam Papua",
+                        "Tumis Sayur Papua",
+                        "Sambal Papua",
+                        "Nasi Goreng Papua Barat Daya",
+                        "Ayam Bakar/Soto/Mie Kuah/Sambal/Es Campur/Kerupuk wilayah Papua lainnya"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "RM Sendok Garpu Jayapura",
                             "url": "https://maps.app.goo.gl/ekcLxCsdDT7XtohV7"
@@ -13033,7 +13444,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Hawai Bakery & Pit's Corner Papua Specialty Coffee",
+                    "nama_restoran": "Hawai Bakery Manokwari",
                     "lokasi": "Manokwari & Jayapura",
                     "catatan": "Viral untuk oleh-oleh abon gulung & kopi Papua yang ramai anak muda",
                     "cakupan_makanan": [
@@ -13047,7 +13458,21 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Hawai Bakery Manokwari",
                             "url": "https://maps.app.goo.gl/vV8Cs68NK9zWkH6a9"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Pit's Corner Jayapura",
+                    "lokasi": "Manokwari & Jayapura",
+                    "catatan": "Viral untuk oleh-oleh abon gulung & kopi Papua yang ramai anak muda",
+                    "cakupan_makanan": [
+                        "Abon Gulung",
+                        "Kue Lontar",
+                        "Kue Basah Papua Barat/Barat Daya",
+                        "Kopi Khas Papua",
+                        "Kopi Khas Papua Pegunungan"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Pit's Corner Jayapura",
                             "url": "https://maps.app.goo.gl/gbFrhbLj2qA1Urpg6"
@@ -18222,7 +18647,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "Sate Rembiga Ibu Sinnaseh & Sate Bulayak Suranadi",
+                    "nama_restoran": "Sate Rembiga Ibu Sinnaseh Lombok",
                     "lokasi": "Lombok",
                     "catatan": "Sate Rembiga Ibu Sinnaseh sangat viral dengan ribuan ulasan, ramai terus",
                     "cakupan_makanan": [
@@ -18237,7 +18662,22 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "Sate Rembiga Ibu Sinnaseh Lombok",
                             "url": "https://maps.app.goo.gl/imx9jU4U5feGDEkn8"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sate Bulayak Suranadi",
+                    "lokasi": "Lombok",
+                    "catatan": "Sate Rembiga Ibu Sinnaseh sangat viral dengan ribuan ulasan, ramai terus",
+                    "cakupan_makanan": [
+                        "Sate Bulayak",
+                        "Sate Susu",
+                        "Nasi Puyung",
+                        "Nasi Goreng Nusa Tenggara Barat",
+                        "Bubur Ayam Nusa Tenggara Barat",
+                        "Es Campur Nusa Tenggara Barat"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Sate Bulayak Suranadi",
                             "url": "https://maps.app.goo.gl/UkR2WTAmQob9ccZKA"
@@ -18245,7 +18685,7 @@ const DATA_PULAU = [
                     ]
                 },
                 {
-                    "nama_restoran": "RM Ikan Kuah Asam Tenau & Kampung Ujung",
+                    "nama_restoran": "RM Ikan Kuah Asam Tenau Kupang",
                     "lokasi": "Kupang & Labuan Bajo",
                     "catatan": "Spot kuliner paling ramai dan sering masuk vlog wisata NTT",
                     "cakupan_makanan": [
@@ -18262,7 +18702,24 @@ const DATA_PULAU = [
                         {
                             "nama_tempat": "RM Ikan Kuah Asam Tenau Kupang",
                             "url": "https://maps.app.goo.gl/caMQ1BVjXy66cHrS6"
-                        },
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Kampung Ujung Labuan Bajo",
+                    "lokasi": "Kupang & Labuan Bajo",
+                    "catatan": "Spot kuliner paling ramai dan sering masuk vlog wisata NTT",
+                    "cakupan_makanan": [
+                        "Se'i Sapi",
+                        "Ikan Kuah Asam",
+                        "Jagung Bose",
+                        "Catemak Jagung",
+                        "Kolo (Nasi Bakar Bambu)",
+                        "Rumpu Rampe",
+                        "Jawada",
+                        "Ikan Bakar/Ayam Bakar/Nasi Goreng/Mie Kuah/Tumis Sayur/Sambal/Es Campur/Kopi/Kue Basah Nusa Tenggara Timur"
+                    ],
+                    "google_maps": [
                         {
                             "nama_tempat": "Kampung Ujung Labuan Bajo",
                             "url": "https://maps.app.goo.gl/fMhSwgU6dqij65466"

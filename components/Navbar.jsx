@@ -37,7 +37,7 @@ export default function Navbar() {
                     href="/">
                         <span className="flex h-full items-center font-[Playfair_Display] gap-2">
                             <img 
-                            src="icon.png"
+                            src="/icon.png"
                             alt="Ranusaji website kuliner nusantara" 
                             className="h-10 w-full rounded-full object-contain"/>
                             Ranusaji
@@ -163,6 +163,7 @@ export default function Navbar() {
                     <p className="text-white/60 text-xs mt-4 font-[Montserrat]">Tekan Esc atau klik di luar untuk menutup</p>
                 </div>
             )}
+
         </div>
     )
 }

@@ -135,11 +135,20 @@ export default function Jelajahi() {
                 {/* Header Section */}
                 <div className="flex justify-between items-center mb-6">
                     <div>
-                        <h2 className="font-bold font-[Playfair_Display] sm:text-4xl text-2xl">
-                            Kuliner Khas {selectedIsland?.nama}
+                        {isSearchMode ? (
+                            <h2 className="font-bold font-[Playfair_Display] sm:text-4xl text-2xl">
+                            Hasil Pencarian
                         </h2>
+                        ) : (
+                            <h2 className="font-bold font-[Playfair_Display] sm:text-4xl text-2xl">
+                                Kuliner Khas {selectedIsland?.nama}
+                            </h2>
+                        )}
+                        {/* <h2 className="font-bold font-[Playfair_Display] sm:text-4xl text-2xl">
+                            Kuliner Khas {selectedIsland?.nama}
+                        </h2> */}
                         <p className="text-gray-500 font-[Montserrat] text-sm mt-1">
-                            Menampilkan makanan khas dari pulau {selectedIsland?.nama}
+                            Menampilkan makanan khas dari berbagai pulau
                         </p>
                     </div>
                 </div>
